@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    background-color: #111;
+    color: white;
+    padding: 15px 30px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    padding: 40px 30px;
+    background-color: #f4f4f4;
+}
+
+/* All Main Sections */
+.left-section {
+    padding: 30px;
+    text-align: left;
+    width: 60%;
+    /* Makes content stay left */
+}
+
+/* Headings */
+.left-section h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 5px;
+}
+
+/* Lists */
+.left-section ul {
+    padding-left: 20px;
+}
+
+/* Contact Form */
+form input,
+form textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: #111;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .left-section {
+        width: 100%;
+    }
+}
